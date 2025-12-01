@@ -1,0 +1,19 @@
+# Output data directories
+poc-data/
+*.json
+resource-stats
+
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.log
+
